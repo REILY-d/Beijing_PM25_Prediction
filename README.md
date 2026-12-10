@@ -35,7 +35,7 @@
 ```text
 Beijing_PM25_Prediction/
 ├── main.py
-├── 习题8.1数据集(1).csv
+├── 数据集.csv
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
